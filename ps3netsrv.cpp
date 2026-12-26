@@ -13,6 +13,7 @@
 #include <cstring>
 #include <fstream>
 #include <iostream>
+#include <functional>
 #include <type_traits>
 #include <fcntl.h>
 #include <sys/stat.h>
